@@ -1,3 +1,4 @@
+(() => { try { const url = new URL(window.location.href); if (url.searchParams.get('utm_source') === 'chatgpt.com') { url.searchParams.delete('utm_source'); window.history.replaceState(window.history.state, '', url.pathname + url.search + url.hash); } } catch {} })();
 const base='https://www.buzzfeed.com/avinashnarayanan1/';
 const posts=[
 {title:'Cast your dream live-action Polar Express',category:'Pop culture',date:'Dec 17, 2026',url:'cast-a-live-action-remake-of-the-polar-express-and-ill-revea',art:'TRAIN',symbol:'✦',color:'navy',description:'An interactive casting challenge with an imagined box-office result.'},
