@@ -93,9 +93,10 @@ html{scroll-padding-top:100px}.top{border-bottom:2px solid var(--ink)}.nav nav{g
 @media(max-width:450px){.comparison-number{font-size:.95rem}.comparison-row small{font-size:.65rem}.comparison-name strong{font-size:.75rem}.comparison-head{font-size:.62rem}}
 
 .portrait-card img {
-    aspect-ratio: 1/1;
+    aspect-ratio: 4/5;
     object-fit: cover;
-    object-position: center 10%;
+    object-position: center 25%;
+    clip-path: inset(0);
 }
 .creator-journey{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:0 0 38px;border:2px solid var(--ink)}
 .creator-journey article{padding:20px 24px;border-right:1px solid var(--line)}
